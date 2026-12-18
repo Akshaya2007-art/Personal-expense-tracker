@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: #f3efff; color: #221447; font-family: ui-rounded, "SF Pro Rounded", system-ui, sans-serif; }
+main { max-width: 440px; margin: auto; padding: calc(16px + env(safe-area-inset-top)) 16px 100px; }
+h2 { font-size: 1.3rem; }
+#jar { position: relative; height: 270px; overflow: hidden; background: #3b1d8f; color: #fff;
+  border: 6px solid #221447; border-radius: 28px 28px 70px 70px; }
+#liquid { position: absolute; inset: auto 0 0; background: #0f9f7f; transition: height .6s; }
+#liquid::before { content: ""; position: absolute; top: -10px; left: 0; right: 0; height: 20px;
+  background: radial-gradient(circle at 20px 20px, #0f9f7f 20px, transparent 21px) 0 0 / 40px 20px; }
+.jartext { position: relative; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.jartext b { font-size: 3rem; }
+input, #save, #export, #install { width: 100%; padding: 14px; margin: 7px 0; font: inherit; border-radius: 14px; border: 2px solid #d5caf5; }
+#amount { font-size: 2.4rem; text-align: center; font-weight: bold; }
+#save, #export, #install { background: #ffb400; color: #221447; border: 0; font-weight: bold; }
+#chips { display: flex; flex-wrap: wrap; gap: 8px; }
+#chips button { border: 2px solid #d5caf5; background: #fff; padding: 10px 14px; border-radius: 30px; font: inherit; color: inherit; }
+#chips button.on { background: #3b1d8f; border-color: #3b1d8f; color: #fff; }
+.row { margin: 14px 0; }
+.line { display: flex; justify-content: space-between; }
+.bar { height: 12px; border-radius: 8px; margin-top: 5px; }
+ul { list-style: none; padding: 0; }
+li { display: flex; align-items: center; gap: 10px; padding: 12px 0; border-bottom: 1px solid #d5caf5; }
+li span { flex: 1; }
+li button { border: 0; background: none; font-size: 1.2rem; padding: 8px; }
+nav { position: fixed; bottom: 0; left: 0; right: 0; display: flex; background: #221447; border-radius: 22px 22px 0 0; padding-bottom: env(safe-area-inset-bottom); }
+nav button { flex: 1; border: 0; background: none; color: #fff; padding: 10px; font-size: 1.3rem; opacity: .55; }
+nav button.on { opacity: 1; color: #ffb400; }
+nav small { display: block; font-size: .75rem; }
+#login, #logout { width: 100%; padding: 14px; margin: 7px 0; font: inherit; font-weight: bold; border: 0; border-radius: 14px; background: #ffb400; color: #221447; }
+h1 { margin-top: 0; }

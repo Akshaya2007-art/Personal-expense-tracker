@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b1d8f">
+<title>Paisa Pocket</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="add">
+<main>
+  <h2>Add expense</h2>
+  <input id="amount" type="number" inputmode="decimal" min="1" placeholder="₹ 0">
+  <div id="chips"></div>
+  <input id="note" placeholder="Note (optional)" maxlength="40">
+  <input id="date" type="date">
+  <button id="save">Save expense</button>
+</main>
+<nav>
+  <button data-tab="index">🏠<small>Home</small></button>
+  <button data-tab="add">➕<small>Add</small></button>
+  <button data-tab="history">🧾<small>History</small></button>
+  <button data-tab="settings">⚙️<small>Settings</small></button>
+</nav>
+<script src="app.js"></script>
+</body>
+</html>

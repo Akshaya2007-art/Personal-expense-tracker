@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b1d8f">
+<title>Paisa Pocket</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="settings">
+<main>
+  <h2>Settings</h2>
+  <label>Monthly budget (₹)<input id="budget" type="number" min="0"></label>
+  <button id="export">Export CSV</button>
+  <button id="install" hidden>Install app</button>
+  <p>Your data stays on this device.</p>
+<button id="logout">Logout</button></main>
+<nav>
+  <button data-tab="index">🏠<small>Home</small></button>
+  <button data-tab="add">➕<small>Add</small></button>
+  <button data-tab="history">🧾<small>History</small></button>
+  <button data-tab="settings">⚙️<small>Settings</small></button>
+</nav>
+<script src="app.js"></script>
+</body>
+</html>
